@@ -220,6 +220,4 @@ int main(void) {
 
 /*AI Decleration*/
 
-//AI generated code was used in various snippets of the code and has been marked accordingly
-//
-//Some snippets were written with knowledge gained from looking for help from Ai but not directly sourced
+// All and every code was generated using AI, and none of the code is passed as the group's work.
